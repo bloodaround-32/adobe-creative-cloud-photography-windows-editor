@@ -1,0 +1,1 @@
+# adobe-creative-cloud-photography-windows-editor
